@@ -16,5 +16,5 @@ The script attempts to clean up this data by grouping close (less than ~100 mete
 
 The script also handles discrepencies in the data by only storing valid 'collections', where a collection is defined as a sampling event that occurs in one place over the majority of one day. Thus, if a trap is detected to have moved in the middle of the day, the data from that day will (rightly) not qualify as a valid collection. Alternatively, if there is an outlier in the GPS data in an otherwise valid day, then that outlier will be grouped into a different sampling event which doesn't form a valid collection, while the rest of the data from that day would.
 
-## Unique Identifiers
+## Assigning Unique Identifiers
 Finally, to facilitate continuous data gathering and storing, each valid sampling event is given a unique identifier in the form of [prefix]_[year]_event_[ordinal]. The ordinal is stored in the persistent metadata so that subsequent data produced by the pipeline can still be identified uniquely when stored with previous data. Note that this also means that running the same data through multiple times will produce nonidentical files, because the IDs will be incrementing through each run.
