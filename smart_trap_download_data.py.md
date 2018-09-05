@@ -7,8 +7,9 @@ The download script provides a graphical view of its progress that looks similar
 ![Download graph](https://github.com/chowington/bg-counter-tools/blob/darwin/download_graph.png?raw=true)
 
 In the graph, time goes from left to right, with the requested start time at the far left and the requested end time at the far right. The graph can be interpreted as follows:
-* The numbers at the left are trap IDs that were detected in the initial request
+* The long numbers at the left are trap IDs that were detected in the initial request
 * The amount of data collected for each trap is represented by the solid horizontal bars
 * The green bars represent data that has already been collected
 * The white bars represent new data collected from the request that just finished
-* The vertical bar in the middle marks the beginning of the timeframe that the next request is asking for (the next request always asks for the data from that time to the very end).
+* The vertical bar in the middle marks the beginning of the timeframe that the next request is asking for (the next request always asks for the data from that time to the very end)
+* The numbers at the right are the number of new data points that were received for each trap from the last request
