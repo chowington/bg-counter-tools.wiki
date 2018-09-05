@@ -14,4 +14,4 @@ In the graph, time goes from left to right, with the requested start time at the
 * The green bars represent data that has already been collected.
 * The white bars represent new data collected from the request that just finished.
 * The vertical bar in the middle marks the beginning of the timeframe that the next request is asking for (the next request always asks for the data from that time to the very end).
-* The numbers at the right are the number of new data points that were received for each trap from the last request.
+* The numbers at the right are the number of new data points (captures) that were received for each trap from the last request.
